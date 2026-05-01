@@ -4,7 +4,7 @@ version = 4
 
 [[package]]
 name = "acir"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acir_field",
@@ -37,7 +37,7 @@ dependencies = [
 
 [[package]]
 name = "acir_field"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "ark-bls12-381",
  "ark-bn254 0.5.0",
@@ -52,7 +52,7 @@ dependencies = [
 
 [[package]]
 name = "acvm"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm_blackbox_solver",
@@ -77,7 +77,7 @@ dependencies = [
 
 [[package]]
 name = "acvm_blackbox_solver"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "aes",
@@ -116,7 +116,7 @@ dependencies = [
 
 [[package]]
 name = "acvm_js"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "bn254_blackbox_solver",
@@ -831,7 +831,7 @@ dependencies = [
 
 [[package]]
 name = "bn254_blackbox_solver"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm_blackbox_solver",
@@ -862,7 +862,7 @@ dependencies = [
 
 [[package]]
 name = "brillig"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir_field",
  "itertools 0.14.0",
@@ -873,7 +873,7 @@ dependencies = [
 
 [[package]]
 name = "brillig_vm"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm_blackbox_solver",
@@ -1962,7 +1962,7 @@ dependencies = [
 
 [[package]]
 name = "fm"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "codespan-reporting",
  "iter-extended",
@@ -2809,7 +2809,7 @@ checksum = "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695"
 
 [[package]]
 name = "iter-extended"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 
 [[package]]
 name = "itertools"
@@ -3324,7 +3324,7 @@ dependencies = [
 
 [[package]]
 name = "nargo"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "brillig",
@@ -3354,7 +3354,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_cli"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "ark-bn254 0.5.0",
@@ -3423,7 +3423,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_doc"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "fm",
  "insta",
@@ -3438,7 +3438,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_expand"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "nargo_fmt",
  "noirc_driver",
@@ -3447,7 +3447,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_fmt"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "noirc_errors",
  "noirc_frontend",
@@ -3460,7 +3460,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_fuzz_target"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "afl",
  "nargo",
@@ -3470,7 +3470,7 @@ dependencies = [
 
 [[package]]
 name = "nargo_toml"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "dirs",
  "fm",
@@ -3535,7 +3535,7 @@ dependencies = [
 
 [[package]]
 name = "noir_artifact_cli"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm",
@@ -3560,7 +3560,7 @@ dependencies = [
 
 [[package]]
 name = "noir_ast_fuzzer"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm",
@@ -3592,7 +3592,7 @@ dependencies = [
 
 [[package]]
 name = "noir_ast_fuzzer_fuzz"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "arbitrary",
@@ -3610,7 +3610,7 @@ dependencies = [
 
 [[package]]
 name = "noir_debugger"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "assert_cmd",
@@ -3632,7 +3632,7 @@ dependencies = [
 
 [[package]]
 name = "noir_greybox_fuzzer"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "build-data",
@@ -3653,7 +3653,7 @@ dependencies = [
 
 [[package]]
 name = "noir_inspector"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "assert_cmd",
@@ -3672,7 +3672,7 @@ dependencies = [
 
 [[package]]
 name = "noir_lsp"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "async-lsp",
@@ -3704,7 +3704,7 @@ dependencies = [
 
 [[package]]
 name = "noir_profiler"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "bn254_blackbox_solver",
@@ -3733,7 +3733,7 @@ dependencies = [
 
 [[package]]
 name = "noir_ssa_cli"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "base64",
  "clap",
@@ -3755,7 +3755,7 @@ dependencies = [
 
 [[package]]
 name = "noir_ssa_executor"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "base64",
@@ -3772,7 +3772,7 @@ dependencies = [
 
 [[package]]
 name = "noir_ssa_fuzzer"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "libfuzzer-sys",
@@ -3790,7 +3790,7 @@ dependencies = [
 
 [[package]]
 name = "noir_wasm"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "build-data",
  "console_error_panic_hook",
@@ -3814,7 +3814,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_abi"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "iter-extended",
@@ -3834,7 +3834,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_abi_wasm"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "build-data",
@@ -3853,11 +3853,11 @@ dependencies = [
 
 [[package]]
 name = "noirc_arena"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 
 [[package]]
 name = "noirc_artifacts"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm",
@@ -3877,7 +3877,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_artifacts_info"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acir",
  "acvm",
@@ -3891,7 +3891,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_driver"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "build-data",
@@ -3910,7 +3910,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_errors"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "codespan-reporting",
  "fm",
@@ -3922,7 +3922,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_evaluator"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "arbtest",
@@ -3961,7 +3961,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_frontend"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "base64",
@@ -3996,7 +3996,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_printable_type"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "iter-extended",
@@ -4008,7 +4008,7 @@ dependencies = [
 
 [[package]]
 name = "noirc_span"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "codespan",
  "serde",
@@ -5813,7 +5813,7 @@ dependencies = [
 
 [[package]]
 name = "ssa_verification"
-version = "1.0.0-beta.20"
+version = "1.0.0-beta.21"
 dependencies = [
  "acvm",
  "clap",
